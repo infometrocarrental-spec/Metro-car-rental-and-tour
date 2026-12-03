@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Metro Car Rental And Tour, Guwahati. Self-drive cars, chauffeur-driven rentals, wedding cars and outstation travel.">
+  <meta name="theme-color" content="#0b1d35">
+  <title>Metro Car Rental And Tour | Guwahati</title>
+  <style>
+    :root{--navy:#0b1d35;--blue:#1769aa;--blue2:#2787d8;--pale:#eaf4fc;--ink:#142235;--muted:#68778a;--line:#e2eaf1;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);background:#f7fafd;line-height:1.55}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1160px,92%);margin:auto}
+    .topbar{background:#071629;color:#dbe9f8;font-size:13px;padding:9px 0} .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 4px 20px #0b1d3510} .nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.3px;color:var(--navy)} .brand-mark{width:44px;height:44px;border-radius:13px;background:linear-gradient(145deg,var(--blue2),var(--navy));display:grid;place-items:center;color:#fff;font-size:18px;font-weight:900;box-shadow:0 8px 18px #1769aa35}
+    .brand span small{display:block;font-size:10px;letter-spacing:2px;color:var(--blue);font-weight:700;margin-top:-2px}
+    nav{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:650;color:#34445a} nav a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;padding:13px 19px;font-weight:750;font-size:14px;border:1px solid transparent;transition:.2s;cursor:pointer}
+    .btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 18px #1769aa30} .btn-primary:hover{background:#0e548e;transform:translateY(-1px)}
+    .btn-light{background:#fff;color:var(--navy);border-color:#dce8f2} .menu-btn{display:none;background:#eef5fb;border:0;border-radius:8px;padding:10px;font-size:20px}
+    .hero{background:radial-gradient(circle at 78% 35%,#1d5b8b 0,#102e4e 36%,#091a2e 75%);color:#fff;overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff18;border-radius:50%;right:-100px;top:-170px;box-shadow:0 0 0 50px #ffffff08,0 0 0 100px #ffffff05}
+    .hero-grid{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:28px;min-height:540px;padding:66px 0;position:relative;z-index:1}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:#b8ddff;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800}
+    .eyebrow:before{content:"";width:24px;height:2px;background:#64b5f6}
+    h1{font-size:clamp(38px,5vw,64px);line-height:1.04;letter-spacing:-2px;margin:18px 0} h1 em{font-style:normal;color:#73c1ff}
+    .hero p{color:#d2e1ef;max-width:510px;font-size:17px;margin:0 0 27px} .hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .hero-points{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:#d5e6f5;font-size:13px} .hero-points span:before{content:"✓";color:#75c5ff;font-weight:900;margin-right:8px}
+    .hero-visual{position:relative;min-width:0} .hero-visual img{width:100%;height:370px;object-fit:contain;filter:drop-shadow(0 24px 28px #0008);position:relative;z-index:1}
+    .visual-tag{position:absolute;bottom:18px;left:8%;z-index:2;background:#fff;color:var(--navy);padding:13px 17px;border-radius:12px;box-shadow:0 12px 30px #0003;font-size:13px;font-weight:800}
+    .visual-tag small{display:block;color:var(--muted);font-weight:500}
+    .trust-strip{background:#fff;border-bottom:1px solid var(--line)} .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:22px 0}
+    .trust-item{display:flex;gap:11px;align-items:center;justify-content:center;color:#33465d;font-size:13px;font-weight:700} .trust-icon{width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:var(--pale);color:var(--blue);font-size:18px}
+    section{padding:76px 0} .section-head{text-align:center;max-width:650px;margin:0 auto 34px} .kicker{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:var(--blue);font-weight:850} h2{font-size:clamp(28px,3vw,40px);line-height:1.15;color:var(--navy);margin:9px 0 12px;letter-spacing:-.8px} .section-head p{color:var(--muted);margin:0}
+    .filter-note{text-align:center;color:var(--muted);font-size:13px;margin:-17px 0 27px}
+    .cars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px} .car-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 24px #102e4e08;transition:.22s} .car-card:hover{transform:translateY(-4px);box-shadow:0 16px 35px #102e4e14}
+    .car-photo{height:190px;background:linear-gradient(135deg,#f8fbfe,#e9f1f8);display:grid;place-items:center;padding:12px} .car-photo img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+    .car-info{padding:17px 18px 18px} .car-type{font-size:10px;text-transform:uppercase;letter-spacing:1.4px;color:var(--blue);font-weight:850} .car-info h3{margin:5px 0 14px;font-size:18px;color:var(--navy)}
+    .price-row{border-top:1px solid var(--line);padding-top:13px;display:flex;align-items:center;justify-content:space-between;gap:10px} .price-row strong{font-size:20px;color:var(--navy)} .price-row small{font-size:11px;color:var(--muted);margin-left:4px} .request-price{font-size:15px!important;color:var(--blue)!important} .small-link{font-size:12px;color:var(--blue);font-weight:800}
+    .services{background:#edf5fb} .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px} .service-card{background:#fff;border:1px solid #e0ebf4;padding:23px;border-radius:15px} .service-icon{width:45px;height:45px;border-radius:13px;background:#e8f4ff;display:grid;place-items:center;font-size:22px;margin-bottom:15px} .service-card h3{margin:0 0 7px;color:var(--navy);font-size:17px} .service-card p{margin:0;color:var(--muted);font-size:13px}
+    .booking-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start} .booking-copy{background:var(--navy);color:#fff;border-radius:18px;padding:30px} .booking-copy h2{color:#fff} .booking-copy p{color:#ccdae8} .contact-line{padding:12px 0;border-top:1px solid #ffffff20;font-size:14px;color:#e4eff9} .contact-line b{display:block;color:#fff;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px}
+    form{background:#fff;border:1px solid var(--line);padding:28px;border-radius:18px;box-shadow:0 12px 30px #102e4e0a} .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px} label{display:block;font-size:12px;font-weight:750;color:#43546a;margin-bottom:6px} input,select,textarea{width:100%;padding:12px 13px;border:1px solid #d9e4ee;border-radius:9px;background:#fbfdff;font:inherit;color:var(--ink);outline:none} input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1769aa15} .field{margin-bottom:14px} textarea{min-height:92px;resize:vertical} .full{grid-column:1/-1} .form-hint{font-size:11px;color:var(--muted);margin:10px 0 0}
+    .footer{background:#071629;color:#d4e1ef;padding:42px 0 20px} .footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px} .footer h3{color:#fff;margin:0 0 13px} .footer p,.footer a{font-size:13px;color:#b9c9d9} .footer a:hover{color:#fff} .footer-bottom{border-top:1px solid #ffffff1a;margin-top:28px;padding-top:17px;font-size:11px;color:#8fa4ba;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .wa-float{position:fixed;right:20px;bottom:20px;z-index:20;background:#20b965;color:#fff;padding:14px 18px;border-radius:99px;font-weight:850;box-shadow:0 10px 25px #0b452c40;font-size:13px}
+    @media(max-width:850px){nav{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:18px 4%;box-shadow:0 10px 18px #0b1d3515;flex-direction:column;align-items:flex-start;gap:16px}nav.open{display:flex}.menu-btn{display:block}.nav>.btn{display:none}.hero-grid{grid-template-columns:1fr;padding:55px 0 35px}.hero-visual img{height:280px}.trust-grid{grid-template-columns:repeat(2,1fr)}.cars-grid{grid-template-columns:repeat(2,1fr)}.service-grid{grid-template-columns:repeat(2,1fr)}.booking-grid{grid-template-columns:1fr}}
+    @media(max-width:540px){.topbar .wrap{justify-content:center;text-align:center}.brand{font-size:13px}.brand-mark{width:39px;height:39px}.hero-grid{min-height:auto}h1{letter-spacing:-1.2px}.hero p{font-size:15px}.hero-visual img{height:220px}section{padding:56px 0}.cars-grid{grid-template-columns:1fr 1fr;gap:11px}.car-photo{height:130px;padding:7px}.car-info{padding:12px}.car-info h3{font-size:14px;min-height:38px}.price-row strong{font-size:16px}.price-row{align-items:flex-start;flex-direction:column}.small-link{font-size:11px}.service-grid{grid-template-columns:1fr 1fr;gap:10px}.service-card{padding:16px}.trust-item{font-size:11px;justify-content:flex-start}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}form{padding:20px}.footer-grid{grid-template-columns:1fr}.wa-float{right:12px;bottom:12px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>📍 Guwahati, Assam</span><span>Call: 9101574109 &nbsp;|&nbsp; 7086257422</span></div></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#home"><div class="brand-mark">M</div><span>METRO CAR RENTAL<small>AND TOUR</small></span></a>
+    <nav id="mainNav"><a href="#home">Home</a><a href="#fleet">Our Cars</a><a href="#services">Services</a><a href="#booking">Book a Car</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-primary" href="https://wa.me/919282548439" target="_blank" rel="noopener">WhatsApp Us ↗</a>
+    <button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('mainNav').classList.toggle('open')">☰</button>
+  </div></header>
+
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Your journey, our responsibility</div>
+        <h1>Drive your way.<br><em>Explore more.</em></h1>
+        <p>Find the right car for your next city ride, weekend escape, wedding celebration or outstation journey. Easy enquiries and friendly service from Guwahati.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#fleet">Explore Our Cars →</a><a class="btn btn-light" href="#booking">Book / Enquire</a></div>
+        <div class="hero-points"><span>Self-drive rentals</span><span>Driver available</span><span>Local & outstation</span></div>
+      </div>
+      <div class="hero-visual"><img src="assets/car-01.jpg" alt="Mahindra XUV700 available for rental"><div class="visual-tag">A car for every journey<small>Choose from our vehicle collection</small></div></div>
+    </div></section>
+
+    <div class="trust-strip"><div class="wrap trust-grid">
+      <div class="trust-item"><span class="trust-icon">🚘</span>Wide vehicle choice</div>
+      <div class="trust-item"><span class="trust-icon">📲</span>Easy WhatsApp enquiry</div>
+      <div class="trust-item"><span class="trust-icon">🧭</span>Local & outstation trips</div>
+      <div class="trust-item"><span class="trust-icon">🤝</span>Helpful support</div>
+    </div></div>
+
+    <section id="fleet"><div class="wrap">
+      <div class="section-head"><div class="kicker">Our vehicle collection</div><h2>Find the car that fits your journey</h2><p>Explore our available models and daily self-drive starting rates. Contact us to confirm availability and booking terms.</p></div>
+      <div class="filter-note">Daily self-drive rates · Prices in Indian Rupees (INR)</div>
+      <div class="cars-grid">
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-01.jpg" alt="Mahindra XUV700" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Mahindra XUV700</h3>
+          <div class="price-row"><div><strong>₹3,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Mahindra XUV700." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-02.jpg" alt="Hyundai Venue N Line" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Compact SUV</div>
+          <h3>Hyundai Venue N Line</h3>
+          <div class="price-row"><div><strong>₹2,499</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Hyundai Venue N Line." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-03.jpg" alt="Hyundai i20" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Hatchback</div>
+          <h3>Hyundai i20</h3>
+          <div class="price-row"><div><strong>₹1,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Hyundai i20." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/hyundai-verna-black.jpg" alt="Black Hyundai Verna" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Sedan · Photo 1</div>
+          <h3>Hyundai Verna</h3>
+          <div class="price-row"><div><strong>₹2,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Hyundai Verna." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/hyundai-elantra-white.jpg" alt="White Hyundai Elantra" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Sedan</div>
+          <h3>Hyundai Elantra</h3>
+          <div class="price-row"><div><strong>₹2,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Hyundai Elantra." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-06.jpg" alt="Hyundai Grand i10" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Hatchback</div>
+          <h3>Hyundai Grand i10</h3>
+          <div class="price-row"><div><strong>₹1,699</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Hyundai Grand i10." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-07.jpg" alt="Mahindra Bolero" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Mahindra Bolero</h3>
+          <div class="price-row"><div><strong>₹3,299</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Mahindra Bolero." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-08.jpg" alt="Mahindra Scorpio" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Mahindra Scorpio</h3>
+          <div class="price-row"><div><strong>₹3,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Mahindra Scorpio." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-09.jpg" alt="Mahindra Thar" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Lifestyle SUV</div>
+          <h3>Mahindra Thar</h3>
+          <div class="price-row"><div><strong>₹3,499</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Mahindra Thar." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-10.jpg" alt="Toyota Fortuner" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Premium SUV</div>
+          <h3>Toyota Fortuner</h3>
+          <div class="price-row"><div><strong>₹6,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Toyota Fortuner." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/kia-seltos.jpg" alt="Kia Seltos" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Kia Seltos</h3>
+          <div class="price-row"><div><strong>₹2,799</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Kia Seltos." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-12.jpg" alt="Maruti Suzuki Swift" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Hatchback</div>
+          <h3>Maruti Suzuki Swift</h3>
+          <div class="price-row"><div><strong>₹1,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Maruti Suzuki Swift." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-13.jpg" alt="Maruti Suzuki Ertiga" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">MUV · 7 Seater</div>
+          <h3>Maruti Suzuki Ertiga</h3>
+          <div class="price-row"><div><strong>₹2,499</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Maruti Suzuki Ertiga." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-14.jpg" alt="Maruti Suzuki Dzire" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Sedan</div>
+          <h3>Maruti Suzuki Dzire</h3>
+          <div class="price-row"><div><strong>₹1,899</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Maruti Suzuki Dzire." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/car-15.jpg" alt="Toyota Innova Crysta" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Premium MUV</div>
+          <h3>Toyota Innova Crysta</h3>
+          <div class="price-row"><div><strong>₹3,999</strong></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello Metro Car Rental And Tour, I want to enquire about Toyota Innova Crysta." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/new-thar-roxx.jpeg" alt="Mahindra Thar Roxx" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Mahindra Thar Roxx</h3>
+          <div class="price-row"><div><strong>₹3,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Mahindra%20Thar%20Roxx." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/new-scorpio-n.jpeg" alt="Mahindra Scorpio N" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Mahindra Scorpio N</h3>
+          <div class="price-row"><div><strong>₹3,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Mahindra%20Scorpio%20N." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/new-xuv-3xo.jpeg" alt="Mahindra XUV 3XO" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Compact SUV</div>
+          <h3>Mahindra XUV 3XO</h3>
+          <div class="price-row"><div><strong>₹2,299</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Mahindra%20XUV%203XO." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/new-tata-sierra.jpeg" alt="Tata Sierra" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Tata Sierra</h3>
+          <div class="price-row"><div><strong>₹3,499</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Tata%20Sierra." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/new-tata-nexon.jpeg" alt="Tata Nexon" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Tata Nexon</h3>
+          <div class="price-row"><div><strong>₹2,199</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Tata%20Nexon." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/new-tata-punch.jpeg" alt="Tata Punch" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Compact SUV</div>
+          <h3>Tata Punch</h3>
+          <div class="price-row"><div><strong>₹1,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Tata%20Punch." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/new-grand-vitara.jpeg" alt="Maruti Grand Vitara" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Maruti Grand Vitara</h3>
+          <div class="price-row"><div><strong>₹2,499</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Maruti%20Grand%20Vitara." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/new-wagonr.jpeg" alt="Maruti WagonR" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">Hatchback</div>
+          <h3>Maruti WagonR</h3>
+          <div class="price-row"><div><strong>₹1,799</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Maruti%20WagonR." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/kia-sonet.jpg" alt="Kia Sonet" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Kia Sonet</h3>
+          <div class="price-row"><div><strong>₹1,999</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Kia%20Sonet." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="car-card">
+        <div class="car-photo"><img src="assets/new-hyundai-creta.jpeg" alt="Hyundai Creta" loading="lazy"></div>
+        <div class="car-info">
+          <div class="car-type">SUV</div>
+          <h3>Hyundai Creta</h3>
+          <div class="price-row"><div><strong>₹2,499</strong><small>/ day</small></div>
+            <a class="small-link" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20enquire%20about%20Hyundai%20Creta." target="_blank" rel="noopener">Enquire ↗</a>
+          </div>
+        </div>
+      </article></div>
+    </div></section>
+
+    <section class="services" id="services"><div class="wrap">
+      <div class="section-head"><div class="kicker">What we offer</div><h2>Travel services made simple</h2><p>Choose a rental option that works for your plans.</p></div>
+      <div class="service-grid">
+        <div class="service-card"><div class="service-icon">🔑</div><h3>Self-Drive Rentals</h3><p>Choose your preferred vehicle and enjoy the freedom to drive on your own.</p></div>
+        <div class="service-card"><div class="service-icon">🧑‍✈️</div><h3>Car With Driver</h3><p>Chauffeur-driven options for comfortable city rides and longer journeys.</p></div>
+        <div class="service-card"><div class="service-icon">💍</div><h3>Wedding Rentals</h3><p>Make your special day memorable with a suitable rental vehicle.</p></div>
+        <div class="service-card"><div class="service-icon">🏔️</div><h3>Outstation Trips</h3><p>Plan trips around Assam, Meghalaya, Arunachal Pradesh and beyond.</p></div>
+      </div>
+    </div></section>
+
+    <section id="booking"><div class="wrap booking-grid">
+      <div class="booking-copy"><div class="kicker" style="color:#8bcaff">Let's get you moving</div><h2>Ready to book your ride?</h2><p>Send your trip details through the enquiry form. WhatsApp opens with your message ready to send. Tap the WhatsApp number to chat, or tap the email address to write an enquiry.</p>
+        <div class="contact-line"><b>WhatsApp booking</b><a href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20make%20a%20booking%20enquiry." target="_blank" rel="noopener" aria-label="Chat with Metro Car Rental and Tour on WhatsApp">+91 9282548439 · Chat on WhatsApp ↗</a></div>
+        <div class="contact-line"><b>Call us</b>+91 9101574109 · +91 7086257422</div>
+        <div class="contact-line"><b>Email enquiry</b><a href="mailto:infometrocarrental@gmail.com?subject=Car%20Rental%20Enquiry" aria-label="Email Metro Car Rental and Tour">infometrocarrental@gmail.com · Send email ↗</a></div>
+      </div>
+      <form id="bookingForm">
+        <h3 style="margin:0 0 18px;color:#0b1d35">Quick booking enquiry</h3>
+        <div class="form-grid">
+          <div class="field"><label for="customer">Your name</label><input id="customer" required placeholder="Enter your name"></div>
+          <div class="field"><label for="mobile">Your phone number</label><input id="mobile" required type="tel" placeholder="Enter phone number"></div>
+          <div class="field"><label for="car">Select vehicle</label><select id="car"><option>Mahindra XUV700</option><option>Hyundai Venue N Line</option><option>Hyundai i20</option><option>Hyundai Verna</option><option>Hyundai Elantra</option><option>Hyundai Grand i10</option><option>Mahindra Bolero</option><option>Mahindra Scorpio</option><option>Mahindra Thar</option><option>Toyota Fortuner</option><option>Kia Seltos</option><option>Maruti Suzuki Swift</option><option>Maruti Suzuki Ertiga</option><option>Maruti Suzuki Dzire</option><option>Toyota Innova Crysta</option><option>Mahindra Thar Roxx</option><option>Mahindra Scorpio N</option><option>Mahindra XUV 3XO</option><option>Tata Sierra</option><option>Tata Nexon</option><option>Tata Punch</option><option>Maruti Grand Vitara</option><option>Maruti WagonR</option><option>Kia Carens</option><option>Kia Sonet</option><option>Kia Seltos</option><option>Hyundai Creta</option><option>Not sure yet</option></select></div>
+          <div class="field"><label for="type">Rental type</label><select id="type"><option>Self-drive</option><option>With driver</option><option>Wedding rental</option><option>Outstation</option></select></div>
+          <div class="field"><label for="date">Pickup date</label><input id="date" type="date"></div>
+          <div class="field"><label for="days">Number of days</label><input id="days" type="number" min="1" placeholder="e.g. 2"></div>
+          <div class="field full"><label for="details">Pickup location / trip details</label><textarea id="details" placeholder="Tell us where you want to go..."></textarea></div>
+          <div class="field full"><button class="btn btn-primary" type="submit" style="width:100%">Send Enquiry on WhatsApp ↗</button><p class="form-hint">Your enquiry is sent only after you press Send in WhatsApp. Availability and final charges will be confirmed by our team.</p></div>
+        </div>
+      </form>
+    </div></section>
+  </main>
+
+  <footer class="footer" id="contact"><div class="wrap">
+    <div class="footer-grid">
+      <div><h3>METRO CAR RENTAL AND TOUR</h3><p>Your journey, our responsibility. Self-drive and chauffeur-driven car rental services from Guwahati.</p></div>
+      <div><h3>Contact</h3><p>Phone: <a href="tel:9101574109">9101574109</a><br>Phone: <a href="tel:7086257422">7086257422</a><br>WhatsApp: <a href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20make%20a%20booking%20enquiry." target="_blank" rel="noopener">9282548439</a><br>Email: <a href="mailto:infometrocarrental@gmail.com?subject=Car%20Rental%20Enquiry">infometrocarrental@gmail.com</a></p></div>
+      <div><h3>Visit us</h3><p>Kahilipara, Dakshingaon,<br>DGM Road, House No. 38,<br>Guwahati, Assam, India.</p></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Metro Car Rental And Tour. All rights reserved.</span><span>Website preview · Contact us for availability and final booking terms.</span></div>
+  </div></footer>
+  <a class="wa-float" href="https://wa.me/919282548439?text=Hello%20Metro%20Car%20Rental%20And%20Tour%2C%20I%20want%20to%20make%20a%20booking%20enquiry." target="_blank" rel="noopener">WhatsApp Booking</a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('bookingForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const v = id => document.getElementById(id).value.trim();
+      const msg = `Hello Metro Car Rental And Tour!%0AName: ${encodeURIComponent(v('customer'))}%0APhone: ${encodeURIComponent(v('mobile'))}%0AVehicle: ${encodeURIComponent(v('car'))}%0ARental type: ${encodeURIComponent(v('type'))}%0APickup date: ${encodeURIComponent(v('date') || 'Not specified')}%0ADays: ${encodeURIComponent(v('days') || 'Not specified')}%0ATrip details: ${encodeURIComponent(v('details') || 'Not specified')}`;
+      window.open('https://wa.me/919282548439?text=' + msg, '_blank');
+    });
+  </script>
+</body>
+</html>
